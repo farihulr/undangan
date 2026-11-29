@@ -1,0 +1,6 @@
+{
+  "name": "KalaNikah — Studio Undangan Pernikahan Digital",
+  "description": "Aplikasi demo pembuat undangan pernikahan digital interaktif lengkap dengan editor langsung, generator link tamu, amplop digital, dan buku RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
